@@ -1,23 +1,38 @@
-### Hi, I'm Andrii
+# From your idea to an MVP people can use
 
-I design digital products and build them at **[Bielov Solutions](https://www.bielovsolutions.com)**: websites, apps and the interfaces inside them, from the first sketch to the release.
+**[Bielov Solutions](https://www.bielovsolutions.com)** designs and builds first versions of digital products. You come with an idea. You leave with a working product to show customers and investors.
 
-<a href="https://github.com/bielovsolutions/tools-support"><img src="media/tools-support.webp" alt="Tools Support, a Windows app for support teams" width="100%"></a>
+<a href="https://github.com/bielovsolutions/tools-support"><img src="media/tools-support.webp" alt="Tools Support. One word. Full answer." width="100%"></a>
 
-**[Tools Support](https://github.com/bielovsolutions/tools-support)** is a Windows app for support teams. One short word turns into a full answer in any program. Brand, interface, app and server. Rust, Tauri 2, Leptos.
+**[Tools Support](https://github.com/bielovsolutions/tools-support)** is one of them. Support agents type the same answers all day, so we made an app where one short word turns into the full answer. The brand, the interface and the working product are ours.
 
-### More work
+## What we do for you
 
-| | | |
-|---|---|---|
-| <a href="https://www.behance.net/gallery/258244539/Eat-UP-Food-Delivery-App-UIUX-Design"><img src="media/eat-up.webp" alt="Eat Up"></a> | <a href="https://www.behance.net/gallery/258245005/TraveO-Trip-Planner-Mobile-App-UIUX-Design"><img src="media/trave.webp" alt="Trave"></a> | <a href="https://www.behance.net/gallery/258246837/Tearz-Web-Design-For-An-Online-Clothing-Store"><img src="media/tearz.webp" alt="Tearz"></a> |
-| **Eat Up**<br>Food delivery app | **Trave**<br>Trip planner app | **Tearz**<br>Online clothing store |
+<table>
+  <tr>
+    <td width="50%" valign="top"><b>MVP</b><br>The one thing your product must do, built and working. Your first users try it, and you see what to build next.</td>
+    <td width="50%" valign="top"><b>Product design</b><br>Screens, a clickable prototype and a brand, for a mobile app, a web service or a website.</td>
+  </tr>
+  <tr>
+    <td valign="top"><b>AI integration</b><br>An assistant inside your product, answers from your own documents, routine requests sorted for your team.</td>
+    <td valign="top"><b>Prompt engineering</b><br>Prompts written for your tasks in your tone of voice, and tested on real examples before launch.</td>
+  </tr>
+</table>
 
-### What I work with
+We design in **Figma** and launch websites in **Framer** and **Webflow**.
 
-**Design:** Figma, product and UI/UX design, design systems, branding<br>
-**Code:** Rust, Tauri, Leptos, JavaScript, TypeScript, Webflow, Framer
+## More work
 
-### Contact
+<table>
+  <tr>
+    <td width="33%" valign="top"><a href="https://www.behance.net/gallery/258244539/Eat-UP-Food-Delivery-App-UIUX-Design"><img src="media/eat-up.webp" alt="Eat Up, a food delivery app"></a><br><b>Eat Up</b><br>Food delivery app</td>
+    <td width="33%" valign="top"><a href="https://www.behance.net/gallery/258245005/TraveO-Trip-Planner-Mobile-App-UIUX-Design"><img src="media/trave.webp" alt="Trave, a trip planner app"></a><br><b>Trave</b><br>Trip planner app</td>
+    <td width="33%" valign="top"><a href="https://www.behance.net/gallery/258246837/Tearz-Web-Design-For-An-Online-Clothing-Store"><img src="media/tearz.webp" alt="Tearz, an online clothing store"></a><br><b>Tearz</b><br>Online clothing store</td>
+  </tr>
+</table>
+
+## Have an idea?
+
+[**Book a free 30-minute call**](https://cal.com/julian-bielovsolutions.com/consultation). Tell us your goals, timeline and budget, and we will agree on the next step together.
 
 [bielovsolutions.com](https://www.bielovsolutions.com) · [Behance](https://www.behance.net/-bielov)
