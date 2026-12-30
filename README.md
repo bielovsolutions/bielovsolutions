@@ -1,6 +1,6 @@
-# From your idea to an MVP people can use
+# You bring the idea. We deliver the finished product.
 
-**[Bielov Solutions](https://www.bielovsolutions.com)** designs and builds first versions of digital products. You come with an idea. You leave with a working product to show customers and investors.
+**[Bielov Solutions](https://www.bielovsolutions.com)** designs and builds digital products from the first sketch to launch: apps, web services and websites. One team does the design, the build and the AI.
 
 <a href="https://github.com/bielovsolutions/tools-support"><img src="media/tools-support.webp" alt="Tools Support. One word. Full answer." width="100%"></a>
 
@@ -10,7 +10,7 @@
 
 <table>
   <tr>
-    <td width="50%" valign="top"><b>MVP</b><br>The one thing your product must do, built and working. Your first users try it, and you see what to build next.</td>
+    <td width="50%" valign="top"><b>Product from idea to launch</b><br>We work out what it should do, design it, build it and prepare it for your customers.</td>
     <td width="50%" valign="top"><b>Product design</b><br>Screens, a clickable prototype and a brand, for a mobile app, a web service or a website.</td>
   </tr>
   <tr>
